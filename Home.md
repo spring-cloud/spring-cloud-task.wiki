@@ -1,7 +1,7 @@
-Spring Cloud Task allows a user to develop and run short lived microservices using Spring Cloud and run them locally or in the cloud.
+Spring Cloud Task allows a user to develop and run short-lived microservices using Spring Cloud and run them locally or in the cloud.
 
 ## Supported Versions
-Spring Cloud Task 2.2.4 is the actively maintained versions.   
+Spring Cloud Task 2.4.0 is the actively maintained version.   
 
 ## Useful Links
 
