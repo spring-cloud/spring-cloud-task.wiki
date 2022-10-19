@@ -48,4 +48,4 @@ Due to updates in Batch 5.0:
 If you have code that uses these fields you may have to update your code.
 
 ## Spring Batch
-There have been several changes in Spring Batch and thus it is recommended that you also read the [Spring Batch migration guide](https://github.com/spring-projects/spring-batch/wiki/Spring-Batch-5.0-Migration-Guide#execution-context-serialization-updates) for Spring Batch as many of these changes may affect users who use Spring Cloud Task plus Spring Batch.   
+There have been several changes in Spring Batch and thus it is recommended that you also read the [Spring Batch migration guide](https://github.com/spring-projects/spring-batch/wiki/Spring-Batch-5.0-Migration-Guide#execution-context-serialization-updates) as many of these changes may affect users who use Spring Cloud Task plus Spring Batch.   
