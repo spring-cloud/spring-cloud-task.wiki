@@ -29,6 +29,14 @@ CREATE SEQUENCE TASK_SEQ START WITH 0 MINVALUE 0 MAXVALUE 9223372036854775807 NO
 
 New applications can use the provided script with no modifications. Existing applications should consider modifying the snippet above to start sequences from the last value in sequence tables used with v4.
 
+#### Oracle 
+Oracle
+In this version, Oracle sequences are now ordered. The sequences creation script has been updated for new applications. Existing applications can use the migration script in org/springframework/batch/core/migration/5.0/migration-oracle.sql to alter the existing sequences.
+
+Moreover, the DDL script for Oracle has been renamed as follows:
+
+`org/springframework/cloud/task/schema-oracle10g.sql` has been renamed to `org/springframework/cloud/task/schema-oracle.sql`.
+
 
 ## Data types updates
 
