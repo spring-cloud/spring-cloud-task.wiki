@@ -41,6 +41,8 @@ Moreover, the DDL script for Oracle has been renamed as follows:
 Due to updates in Spring Cloud Task 3.0: 
 * Metric counters (`readCount`, `writeCount`, etc) in `org.springframework.cloud.task.batch.listener.support.StepExecutionEvent` has been changed from `int` to `long`. All getters and setters have been updated accordingly.
 
+The type of fields startTime, endTime in TaskExecution was changed from java.util.Date to java.time.LocalDateTime.
+
 If you have code that uses these fields you may have to update your code.
 
 ## Observability updates
